@@ -1,0 +1,152 @@
+[
+    {
+        "id": "camisa-01",
+        "titulo": "long sleeves",
+        "imagen": "./img/maya alatorre virtual closet.jpeg",
+        "categoria": {
+            "nombre": "Camisas",
+            "id": "camisas"
+        },
+        "precio": 100.000
+    },
+    {
+        "id": "camisa-02",
+        "titulo": "Baby doll top",
+        "imagen": "./img/Estilo lindo y dulce Camiseta casual de dos piezas para mujer, escuela.jpeg",
+        "categoria": {
+            "nombre": "Camisas",
+            "id": "camisas"
+        },
+        "precio": 90.000
+    },
+    {
+        "id": "camisa-03",
+        "titulo": "Baby doll top",
+        "imagen": "./img/_ (4).jpeg",
+        "categoria": {
+            "nombre": "Camisas",
+            "id": "camisas"
+        },
+        "precio": 90.000
+    },
+    {
+        "id": "camisa-04",
+        "titulo": "loose style y2k shirt",
+        "imagen": "./img/Playera Y2K para hombre con mangas cortas con impresión de lema_personaje para el verano.jpeg",
+        "categoria": {
+            "nombre": "Camisas",
+            "id": "camisas"
+        },
+        "precio": 85.000
+    },
+    {
+        "id": "camisa-05",
+        "titulo": "loose-fitting shirt with cat print",
+        "imagen": "./img/4_56€ _Camisetas con estampado de dibujos animados para mujer, camiseta de manga corta para mujer, Harajuku con estilo, ropa de calle suelta para pareja, ropa y2k, Tops_ _   - AliExpress.jpeg",
+        "categoria": {
+            "nombre": "Camisas",
+            "id": "camisas"
+        },
+        "precio": 85.000
+    },
+    {
+        "id": "pantalon-01",
+        "titulo": "loose shorts",
+        "imagen": "./img/_ (3).jpeg",
+        "categoria": {
+            "nombre": "Pantalones",
+            "id": "pantalones"
+        },
+        "precio": 87.000
+    },
+    {
+        "id": "pantalon-02",
+        "titulo": "Baggy jean",
+        "imagen": "./img/_ (1).jpeg",
+        "categoria": {
+            "nombre": "Pantalones",
+            "id": "pantalones"
+        },
+        "precio": 99.000
+    },
+    {
+        "id": "pantalon-03",
+        "titulo": "Soft loose-fitting pants",
+        "imagen": "./img/_ (2).jpeg",
+        "categoria": {
+            "nombre": "Pantalones",
+            "id": "pantalones"
+        },
+        "precio": 90.000
+    },
+    {
+        "id": "pantalon-04",
+        "titulo": "Straight jean",
+        "imagen": "./img/American Retro Washed Blue Wide Leg Jeans Men's….jpeg",
+        "categoria": {
+            "nombre": "Pantalones",
+            "id": "pantalones"
+        },
+        "precio": 96.000
+    },
+    {
+        "id": "pantalon-05",
+        "titulo": "Flare pants",
+        "imagen": "./img/Y2K Retro Star Denim Flare Pants - Blue _ S.jpeg",
+        "categoria": {
+            "nombre": "Pantalones",
+            "id": "pantalones"
+        },
+        "precio": 97.000
+    },
+    {
+        "id": "accesorio-01",
+        "titulo": "Stray kids lightstick",
+        "imagen": "./img/StrayKids __ Lightstick _ Nachimbong _ ver 2.jpeg",
+        "categoria": {
+            "nombre": "Accesorios",
+            "id": "accesorios"
+        },
+        "precio": 120.000
+    },
+    {
+        "id": "accesorio-02",
+        "titulo": "Illit lightstick",
+        "imagen": "./img/ILLIT LIGHTSTICK.jpeg",
+        "categoria": {
+            "nombre": "Accesorios",
+            "id": "accesorios"
+        },
+        "precio": 127.000
+    },
+    {
+        "id": "accesorio-03",
+        "titulo": "Twice lightstick",
+        "imagen": "./img/Candy bong twice.jpeg",
+        "categoria": {
+            "nombre": "Accesorios",
+            "id": "accesorios"
+        },
+        "precio": 120.000
+    },
+    {
+        "id": "accesorio-04",
+        "titulo": "Wireless headphones",
+        "imagen": "./img/❝    p➋᳟⎯η͜ɢ݂'ѕ⃖.jpeg",
+        "categoria": {
+            "nombre": "Accesorios",
+            "id": "accesorios"
+        },
+        "precio": 130.000
+    },
+    {
+        "id": "accesorio-05",
+        "titulo": "Retro camera",
+        "imagen": "./img/⋅˚₊‧ ଳ ‧₊˚ ⋅.jpeg",
+        "categoria": {
+            "nombre": "Accesorios",
+            "id": "accesorios"
+        },
+        "precio": 500.000
+    }
+]
