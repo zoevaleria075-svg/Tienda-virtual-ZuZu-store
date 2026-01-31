@@ -2,7 +2,7 @@
     {
         "id": "camisa-01",
         "titulo": "long sleeves",
-        "imagen": "./img/maya alatorre virtual closet.jpeg",
+        "imagen": "./img/_.jpeg",
         "categoria": {
             "nombre": "Camisas",
             "id": "camisas"
